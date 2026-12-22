@@ -1,0 +1,7 @@
+{ "telas": [
+  { "nome": "inicio", "rota": "/" },
+  { "nome": "execucoes", "rota": "/execucoes" },
+  { "nome": "regua", "rota": "/regua" },
+  { "nome": "auditoria", "rota": "/auditoria" },
+  { "nome": "catalogo", "rota": "/catalogo" }
+] }
